@@ -1,0 +1,24 @@
+{
+  "name": "redirect301",
+  "version": "1.0.0",
+  "description": "Minimal Heroku app for permanent 301 domain redirects",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests configured\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "express",
+    "redirect",
+    "heroku",
+    "301"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
